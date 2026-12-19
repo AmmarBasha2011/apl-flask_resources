@@ -1,0 +1,20 @@
+{
+  "name": "flask_resources",
+  "package": "flask-resources",
+  "version": "1.0.0",
+  "title": "مكتبة flask_resources للغة APL",
+  "description": "مكتبة flask_resources للغة APL. كلمات عربية للغة APL تلف حزمة flask_resources.",
+  "entry": "flask_resources_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "flask-resources"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "flask_resources"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-flask_resources"
+}
